@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>Pepa</h1>
-  <p><strong>Focused software, clear systems, reliable delivery.</strong></p>
+  <h1>Pures AI</h1>
+  <p><string>Focused software, clear systems, reliable delivery.</strong></p>
   <p>
     We build and maintain products, shared tooling, and engineering foundations
     with an emphasis on quality, simplicity, and long-term maintainability.
